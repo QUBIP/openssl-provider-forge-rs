@@ -712,6 +712,11 @@ pub const OSSL_STORE_PARAM_ISSUER: &::std::ffi::CStr = c"name";
 pub const OSSL_STORE_PARAM_PROPERTIES: &::std::ffi::CStr = c"properties";
 pub const OSSL_STORE_PARAM_SERIAL: &::std::ffi::CStr = c"serial";
 pub const OSSL_STORE_PARAM_SUBJECT: &::std::ffi::CStr = c"subject";
+pub const OSSL_OBJECT_UNKNOWN: u32 = 0;
+pub const OSSL_OBJECT_NAME: u32 = 1;
+pub const OSSL_OBJECT_PKEY: u32 = 2;
+pub const OSSL_OBJECT_CERT: u32 = 3;
+pub const OSSL_OBJECT_CRL: u32 = 4;
 pub type ossl_intmax_t = intmax_t;
 pub type ossl_uintmax_t = uintmax_t;
 #[repr(C)]
